@@ -1,3 +1,3 @@
 Welcome to the jgeXml wiki!
 
-[JSONPath]
+[JSONPath support](JSONPath)
